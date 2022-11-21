@@ -49,7 +49,12 @@ sudo php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
 sudo php composer-setup.php --install-dir=/usr/bin --filename=composer
 ```
 
-- compoer update
+- compoer update check
 ```command
 sudo composer self-update --preview
+```
+
+## 라라벨 설치 전 php extension install
+```code
+sudo apt-get install -y php8.1 php8.1-xml php8.1-curl php8.1-gd php8.1-fileinfo php8.1-mysqli
 ```
