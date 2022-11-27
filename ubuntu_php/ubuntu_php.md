@@ -58,3 +58,8 @@ sudo composer self-update --preview
 ```code
 sudo apt-get install -y php8.1 php8.1-xml php8.1-curl php8.1-gd php8.1-fileinfo php8.1-mysqli
 ```
+
+## php 특정 버전 선택
+```code
+sudo update-alternatives --config php
+```
