@@ -20,7 +20,7 @@ ul li {padding-bottom:3px}
     <li><a href="/georuler/php_document/wiki/php_stan/php_stan">Php Stan</a></li>
 </ul>
 
-<h1><a href="/georuler/php_document/wiki">🦣Laravel</a></h1>
+<h1><a href="/georuler/php_document/wiki">🌶️Laravel</a></h1>
 <details>
     <summary>Laravel</summary>
     <ul>
