@@ -1,1 +1,1 @@
-<h1><a href="/home">Home</a></h1>
+<h1><a href="/georuler/php_document/wiki">Home</a></h1>
