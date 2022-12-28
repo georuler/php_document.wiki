@@ -1,7 +1,7 @@
-<style>
+<!-- <style>
 ul{list-style:none; }
 ul li {padding-bottom:3px}
-</style>
+</style> -->
 
 <h1><a href="/georuler/php_document/wiki">Home</a></h1>
 
