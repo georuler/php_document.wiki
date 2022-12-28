@@ -7,12 +7,12 @@
             <summary>php install</summary>
             <ul>
                 <li><a href="/georuler/php_document/wiki/ubuntu_php/ubuntu_basic">설치전 확인</a></li>
-                <li><a href="">패키지 설치</a></li>
-                <li><a href="">삭제 및 저장소 추가</a></li>
+                <li><a href="/georuler/php_document/wiki/ubuntu_php/ubuntu_package">패키지 설치</a></li>
+                <li><a href="/georuler/php_document/wiki/ubuntu_php/ubuntu_php">삭제 및 저장소 추가</a></li>
             </ul>
-        <details>    
+        </details>
     </li>
-    <li></li>
+    <li><a href="/georuler/php_document/wiki/php_stan/php_stan">Php Stan</a></li>
     <li></li>
 </ul>
 
@@ -31,4 +31,4 @@
         <li><a href="">123</a></li>
         <li><a href="">123</a></li>
     </ul>
-<details>
+</details>
