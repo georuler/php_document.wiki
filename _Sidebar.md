@@ -21,14 +21,11 @@ ul li {padding-bottom:3px}
 </ul>
 
 <h1><a href="/georuler/php_document/wiki">🌶️Laravel</a></h1>
-<details>
-    <summary>Laravel</summary>
-    <ul>
-        <li><a href="/georuler/php_document/wiki/laravel/laravel">Laravel</a></li>
-        <li><a href="/georuler/php_document/wiki/laravel_localPackage/ubuntu_package">로컬패키지 개발</a></li>
-        <li><a href="/georuler/php_document/wiki/laravel_swagger/laravel_swagger">스웨거</a></li>
-    </ul>
-</details>
+<ul>
+    <li><a href="/georuler/php_document/wiki/laravel/laravel">Laravel</a></li>
+    <li><a href="/georuler/php_document/wiki/laravel_localPackage/ubuntu_package">로컬패키지 개발</a></li>
+    <li><a href="/georuler/php_document/wiki/laravel_swagger/laravel_swagger">스웨거</a></li>
+</ul>
 
 <h1><a href="/georuler/php_document/wiki">🐧Linux</a></h1>
 <ul>
