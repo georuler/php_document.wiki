@@ -14,4 +14,9 @@ php/config/database.php
 php/config/logging.php
 php/config/session.php
 php/config/view.php
+
+
+//ssl 관련 파일 제외 처리
+//2023-02-15
+../docker/haproxy/qq010.co.kr/star_qq010_co_kr.key
 ```
