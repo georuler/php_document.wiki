@@ -21,7 +21,9 @@ sudo apt install mariadb-server
 
 - MariaDB client 설치
 ```code
-sudo apt install mariadb-client  
+sudo apt install mariadb-client
+
+sudo service mysql start
 ```
 
 
@@ -46,6 +48,10 @@ select host, user, password from mysql.user;
 create user 'test'@'%' identified by '1234';
 
 //권한 설정
+GRANT ALL PRIVILEGES ON *.* TO 'test'@'%' IDENTIFIED BY '1234';
+
+//reload
+FLUSH PRIVILEGES;
 ```
 
 
@@ -60,6 +66,8 @@ mysqld --print-defaults
 - 외부 접속을 위한 bind-address 변경
 ```code
 sudo vi /etc/mysql/mariadb.conf.d/50-server.cnf
+
+bind-address 0.0.0.0
 ```
 
 - 계정생성
